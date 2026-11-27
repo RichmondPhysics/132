@@ -8,51 +8,90 @@ By Ted Bunn, 2016.  Time: $\sim$40 minutes for first activity
 
 \bigskip
 
+\textbf{Apparatus}
+\begin{itemize}[nosep]
+\item 3D model of point above a current ring
+\item Several colored pencils: green, blue, yellow, orange.
+\end{itemize}
+
+\bigskip
+
+\textbf{Introduction}
+
+In this lab, we will calculate magnetic fields near current-carrying loops, using the Biot-Savart law
+$$\vv{B}=\int \vv{dB} =  \int \frac{\mu_0 I}{4\pi} \frac{\vv{ds} \times \hat{r}}{r^2}.$$
+We'll help ourselves visualize the relationships between $\vv{ds}$, $\vv{r}$, and $\vv{dB}$ using a 3D model, with colored pencils to represent the vectors.  
+
+\medskip
+
 \textbf{Activity 1: Magnetic Field Above a Circular Current Loop}
 
-We have a horizontal 
-circular current loop of radius $R$, carrying
-current $I$.  We want to determine the magnetic field at a point $P$ a
+In the first problem, shown below, a  
+circular wire loop of radius $R$ carries a
+current $I$.  Our goal is to find the magnetic field at the point $P$, which is a
 height $z$ directly above the center of the loop.
-The pictures below show the situation.  In the edge-on view shown on the right, 
-the $\vv{ds}_1$ and $\vv{ds}_2$ are current elements (small segments of the current loop) perpendicular
-to the page.
 
-\vskip 0.4in
 \begin{center}
 \includegraphics{biot_savart_above_loops/circular_loop_3d.pdf}
 \end{center}
 
 \begin{enumerate}[labparts]
-\item On the edge-view diagram above, draw the direction of the vector $\vv{dB}_1$,
-which is the magnetic field produced by the current element $\vv{ds}_1$.  Put the
-tail of the vector at the point $P$, the place where the field
-is being evaluated.  
+\item In words, where does the unit vector $\hat{r}$ in the Biot-Savart law point \textit{from}, and where does it point \textit{to}?
+\answerspace{0.3in}
 
-\item \label{mag}
-Use the Biot-Savart law to express the magnitude of $\vv{dB}_1$
-in terms of the various given quantities in the problem such as $ds$, $I$,
-$R$, and $z$.
-\answerspace{0.7in}
+\item On your 3D model, use colored pencils to represent vectors:
+\begin{itemize}
+\item Hold a \textbf{red} or \textbf{orange} pencil along the circle of wire representing a bit-'o-length vector $\vv{ds}$.
+\item Hold a \textbf{yellow} pencil next to the model in a direction representing $\hat{r}$.
+\item Hold a \textbf{blue} or \textbf{green} pencil at point $P$ on the model representing the 
+bit-'o-magnetic-field vector $\vv{dB}$, pointing in the direction of $\vv{ds} \times \hat{r}$
+\end{itemize}
+\hspace{0.25in}\textit{Make sure that you and your lab partner(s) agree on the directions of all of the vectors before continuing.}
+
+\item What is the angle between your $\vv{ds}$ and your $\hat{r}$ vectors?
+\answerspace{0.3in}
+
+\end{enumerate}
+
+\pagebreak[3]
+\figuretoright{0.35}{biot_savart_above_loops/circular_loop_edge_view.pdf}{
+In the edge-on view of the wire loop shown on the right, 
+the vectors $\vv{ds}_1$ and $\vv{ds}_2$ are small segments of the current loop pointing out of the page and into the page, respectively.
+\begin{enumerate}[resume,labparts]
+
+\item On the diagram to the right, draw and label the vectors $\hat{r}_1$ and $\vv{dB}_1$,  representing the magnetic field due to \textit{only} the current in $\vv{ds}_1$. Draw $\vv{dB}_1$ with its tail at point $P$, the place where the field
+is being evaluated.
 
 \item Now consider the current element $\vv{ds}_2$ on the exact opposite
-side of the loop.  Draw the direction of the magnetic field $\vv{dB}_2$
-caused by this current element.  (Label your vectors $\vv{dB}_1$ and $\vv{dB}_2$ 
-to distinguish them)
+side of the loop.  
+Draw and label the vectors $\hat{r}_2$ and $\vv{dB}_2$,  representing the magnetic field due to \textit{only} the current in $\vv{ds}_2$.
+\end{enumerate}
 
+\bigskip
+\textbf{Activity 2: Calculating} $\vv{\bm{B}}$
+
+\begin{enumerate}[labparts]
+\item Use the Biot-Savart law to express the magnitude of $\vv{dB}_1$
+in terms of the various given quantities in the problem such as $ds$, $I$,
+$R$, and $z$.
+\label{mag}
+\answerspace{0.7in}
+\end{enumerate}
+}
+
+\begin{enumerate}[resume,labparts]
 \item When we eventually add up (i.e., integrate) all the $\vv{dB}$'s from
 all the different current elements, what will be the direction of  
 the resulting
-vector?
-\answerspace{0.5in}
+vector $\vv{B}$?
+\answerspace{0.4in}
 
 \item \label{component}
 Before we do the integration, we need to pick out just that
 one component of $\vv{dB}$.  Indicate an appropriate angle $\theta$
-on your drawing, and write down an expression giving the
-relevent component of $\vv{dB}$ in terms of the magnitude
-$dB$ and the angle $\theta$.
-\answerspace{0.5in}
+on your drawing, and write down an expression giving $dB_z$ in terms of 
+$\left| \vv{dB} \right|$ and $\theta$.
+\answerspace{0.4in}
 
 \item \label{triangle}
 We need to express the angle $\theta$ in terms of the given
@@ -64,7 +103,7 @@ in terms of $R$ and $z$.
 
 \item Put your answers to questions \ref{mag}, \ref{component},
 \ref{triangle} together
-to give an expression giving the relevant component of $\vv{dB}$
+to give an expression for $dB_z$
 in terms of the various given quantities $I$, $R$, $z$, and $ds$.
 \answerspace{0.5in}
 
@@ -73,19 +112,17 @@ Integrate the previous expression to get the magnitude of the
 magnetic field produced by the entire loop of current.  (Note: if you
 find yourself doing a hard integral, you're thinking about it the wrong
 way!)
-\answerspace{1in}
+\answerspace{0.6in}
 
-\item What does your answer say about the strength of the magnetic
-field right at the center of the loop, at the point $z=0$?
-(The result should agree with the expression we got earlier for 
-this quantity, namely $B=\mu_0I/2R$.)
-\answerspace{0.5in}
+\item What does your answer reduce to in the special case of $z=0$?
+Is this value correct?
+\answerspace{0.3in}
 
 \end{enumerate}
 
 \bigskip
 
-{\bf Activity 2: Magnetic Field Above a Square Current Loop}
+{\bf Activity 3: Magnetic Field Above a Square Current Loop}
 
 Now suppose that we have a loop of wire shaped like a square as shown.
 The square lies in the $xy$ plane and is centered on the origin.
@@ -94,7 +131,6 @@ It carries current $I$ going counterclockwise.  As in the previous
 part, our goal is to calculate the magnetic field at a point 
 located a height $z$ above the center of the loop.  
 
-\vspace{0.4in}
 \centerline{\includegraphics{biot_savart_above_loops/square_loop_3d.pdf}}
 \medskip
 
@@ -120,7 +156,7 @@ you derived in Lab \ref{biot_savart_straight_wire}. What is it? Note: the thing
 called $y$ in that lab is the distance from the center of
 the wire to the point at which the field is being evaluated. 
 In this case, what is that quantity (in terms of $z$ and $a$)?
-\answerspace{0.7in}
+\answerspace{0.6in}
 
 \item When we add up the contributions from all four sides, only
 one component is going to matter.  Decide which
@@ -128,17 +164,17 @@ component that is. Then indicate an
 appropriate angle $\theta$ on your drawing, and 
 write down an expression giving
 the magnitude of the relevant component of $\vec{B}_1$ in terms of $\theta$.  
-\answerspace{0.7in}
+\answerspace{0.6in}
 
 \item Draw a triangle showing the angle $\theta$ from the previous part,
 as well as lengths such as $z$ and $a$.  Express the relevant trigonometric
 function of $\theta$ in terms of these quantities.
-\answerspace{0.7in}
+\answerspace{0.5in}
 
 \item Put the last three steps together to get an expression giving the
 relevant component of $\vec{B}_1$ in terms of the given quantities of the
 problem, such as $I$, $a$, and $z$.  
-\answerspace{0.7in}
+\answerspace{0.5in}
 
 \item \label{answer2}
 The other three sides of the square will give contributions
@@ -154,7 +190,7 @@ center of the square (that is, at $z=0$)?
 \end{enumerate}
 
 \pagebreak[2]
-\textbf{Activity 3: The Field at Very Great Distances}
+\textbf{Activity 4: The Field at Very Great Distances}
 
 In this activity, we'll consider the results of the previous
 two calculations in the case where $z$ is very large -- that is,
